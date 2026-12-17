@@ -41,11 +41,11 @@
 
 ## 🔔 𝙼𝚢 𝚁𝚎𝚌𝚎𝚗𝚝 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#294](https://github.com/eco-incorp/sauce/pull/294#issuecomment-7787957794) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
-2. 🎉 Merged PR [#296](https://github.com/eco-incorp/sauce/pull/296) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
-3. 🗣 Commented on [#296](https://github.com/eco-incorp/sauce/pull/296#issuecomment-7786568104) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
-4. 🗣 Commented on [#294](https://github.com/eco-incorp/sauce/pull/294#issuecomment-7780619189) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
-5. 🎉 Merged PR [#69](https://github.com/eco/permit3/pull/69) in [eco/permit3](https://github.com/eco/permit3)
+1. 🎉 Merged PR [#294](https://github.com/eco-incorp/sauce/pull/294) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
+2. 🗣 Commented on [#294](https://github.com/eco-incorp/sauce/pull/294#issuecomment-7787957794) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
+3. 🎉 Merged PR [#296](https://github.com/eco-incorp/sauce/pull/296) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
+4. 🗣 Commented on [#296](https://github.com/eco-incorp/sauce/pull/296#issuecomment-7786568104) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
+5. 🗣 Commented on [#294](https://github.com/eco-incorp/sauce/pull/294#issuecomment-7780619189) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
 <!--END_SECTION:activity-->
 
 ## 📈 My GitHub Stats
