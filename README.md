@@ -41,11 +41,11 @@
 
 ## 🔔 𝙼𝚢 𝚁𝚎𝚌𝚎𝚗𝚝 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#16](https://github.com/eco-incorp/kitchen/pull/16) in [eco-incorp/kitchen](https://github.com/eco-incorp/kitchen)
-2. 🎉 Merged PR [#294](https://github.com/eco-incorp/sauce/pull/294) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
-3. 🗣 Commented on [#294](https://github.com/eco-incorp/sauce/pull/294#issuecomment-7787957794) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
-4. 🎉 Merged PR [#296](https://github.com/eco-incorp/sauce/pull/296) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
-5. 🗣 Commented on [#296](https://github.com/eco-incorp/sauce/pull/296#issuecomment-7786568104) in [eco-incorp/sauce](https://github.com/eco-incorp/sauce)
+1. 🚀 Published release [Oikon Money 1.0.0](https://github.com/oikonai/oikon-money/releases/tag/v1.0.0) in [oikonai/oikon-money](https://github.com/oikonai/oikon-money)
+2. 🚀 Published release [Oikon Career 0.7.2](https://github.com/oikonai/oikon-career/releases/tag/v0.7.2) in [oikonai/oikon-career](https://github.com/oikonai/oikon-career)
+3. 🚀 Published release [Oikon Career 0.7.1](https://github.com/oikonai/oikon-career/releases/tag/v0.7.1) in [oikonai/oikon-career](https://github.com/oikonai/oikon-career)
+4. 🚀 Published release [Oikon Pulse 0.4.0](https://github.com/oikonai/oikon-pulse/releases/tag/v0.4.0) in [oikonai/oikon-pulse](https://github.com/oikonai/oikon-pulse)
+5. 🎉 Merged PR [#16](https://github.com/eco-incorp/kitchen/pull/16) in [eco-incorp/kitchen](https://github.com/eco-incorp/kitchen)
 <!--END_SECTION:activity-->
 
 ## 📈 My GitHub Stats
