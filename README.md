@@ -41,7 +41,7 @@
 
 ## 🔔 𝙼𝚢 𝚁𝚎𝚌𝚎𝚗𝚝 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Oikon Money 1.0.0](https://github.com/oikonai/oikon-money/releases/tag/v1.0.0) in [oikonai/oikon-money](https://github.com/oikonai/oikon-money)
+1. 🚀 Published release [Oikon Money 1.0.0](https://github.com/oikonai/oikon-money-plugin/releases/tag/v1.0.0) in [oikonai/oikon-money-plugin](https://github.com/oikonai/oikon-money-plugin)
 2. 🚀 Published release [Oikon Career 0.7.2](https://github.com/oikonai/oikon-career/releases/tag/v0.7.2) in [oikonai/oikon-career](https://github.com/oikonai/oikon-career)
 3. 🚀 Published release [Oikon Career 0.7.1](https://github.com/oikonai/oikon-career/releases/tag/v0.7.1) in [oikonai/oikon-career](https://github.com/oikonai/oikon-career)
 4. 🚀 Published release [Oikon Pulse 0.4.0](https://github.com/oikonai/oikon-pulse/releases/tag/v0.4.0) in [oikonai/oikon-pulse](https://github.com/oikonai/oikon-pulse)
